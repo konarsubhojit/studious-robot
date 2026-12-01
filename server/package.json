@@ -24,9 +24,9 @@
     "@socket.io/redis-adapter": "^8.3.0",
     "drizzle-orm": "^0.45.4",
     "express": "^5.3.0",
-    "firebase-admin": "^14.5.0",
+    "firebase-admin": "^14.5.1",
     "pg": "^8.23.1",
-    "redis": "^6.3.1",
+    "redis": "^6.4.0",
     "socket.io": "^4.8.4"
   },
   "license": "MIT",
@@ -34,12 +34,12 @@
     "@types/express": "^5.0.6",
     "@types/node": "^26.6.6",
     "@types/pg": "^8.23.1",
-    "dotenv": "^18.0.9",
+    "dotenv": "^18.0.10",
     "drizzle-kit": "^0.31.11",
-    "eslint": "^10.13.0",
-    "eslint-plugin-sonarjs": "^4.2.2",
+    "eslint": "^10.16.0",
+    "eslint-plugin-sonarjs": "^4.2.3",
     "socket.io-client": "^4.8.4",
     "typescript": "^5.9.3",
-    "typescript-eslint": "^8.72.1"
+    "typescript-eslint": "^8.74.0"
   }
 }
